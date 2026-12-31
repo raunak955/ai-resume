@@ -22,7 +22,7 @@ const Register = () => {
         e.preventDefault();
 
         try {
-            await api.post("/auth/register", form);
+            await api.post("/api/auth/register", form);
             navigate("/");
         } catch (error) {
             alert(
